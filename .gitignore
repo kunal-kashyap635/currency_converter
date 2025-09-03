@@ -1,0 +1,7 @@
+# Ignore virtual environment folders
+venv/
+.venv/
+env/
+.env/
+currency_env/
+.currency_env/
